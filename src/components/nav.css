@@ -1,0 +1,35 @@
+
+/* nav .container{
+    display: flex !important;
+    justify-content: space-between !important;  
+    align-items: center !important;
+    background-color: yellow !important;
+   
+} */
+nav ul {
+   
+    align-items: center !important; 
+}
+nav a{
+    font-size: 20px !important;
+    color: #fff !important;
+    text-transform: capitalize;
+    font-style: italic;
+    
+}
+.btn-custom{
+    background-color:var(--main-color);
+    border-radius: 16px  !important;
+    text-transform: capitalize;
+    border:  2px solid var(--main-color);
+}
+.btn-custom:hover{
+    background-color:transparent;
+    border-radius: 16px  !important;
+    color: var(--main-color) !important;
+    text-transform: capitalize;
+    border:  2px solid var(--main-color);
+}
+nav a:hover{
+    color: var(--main-color) !important;
+}

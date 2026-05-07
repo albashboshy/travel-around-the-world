@@ -1,0 +1,117 @@
+.places{
+    background-image: url('../assets/bg-image-75.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding:1.5rem 0;
+}
+.search-content img{
+    width:100px !important;
+}
+.search-content h2{
+    text-transform: uppercase;
+    padding-top: 1rem ;
+    font-family: 'Playball' cursive;
+}
+.search-content h1{
+    font-weight: bold;
+    margin-top: 1rem ;
+}
+@media(min-width:992px){
+    .search-content h1{
+        font-size: 4rem;
+        font-style: italic  ;
+  font-family: 'Playball' cursive   ;
+        font-weight: 900;
+    
+    }
+}
+.search-content p{
+    margin-top: 1.5rem;
+    font-size: 18px;
+    width: 80%;
+    margin: auto;
+    margin-bottom: 1.5rem;
+}
+@media(min-width:992px){
+    .search-content p{
+        width: 50%;
+         font-size: 24px;
+    }
+}
+.card{
+    border: none;
+    border-radius: 8px !important;
+    margin: 1rem 0;
+}
+.card .img-fluid{
+    width: 100% !important;
+    max-width: 100%;
+    
+}
+.card-body {
+    background-color: #fff !important;
+}
+.card-body .card-title{
+
+    display:flex;
+    gap: 1.9rem ;
+    padding: 0.5rem ;
+    align-items: center;
+    font-weight: bold;
+}
+.card-title span sub{
+    font-size: 20px;
+
+}
+.card-text{
+
+    width: 100% !important;
+    color:#AEB0B5;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #AEB0B5;
+    font-size: 19px !important;
+}
+.card-footer{
+    border: none ;
+    background-color:  transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem ;
+}
+.card-footer  .times{
+    font-size: 20px !important;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem 
+}
+.card-footer .times svg{
+    font-size: 89px !important;
+    fill: black !important;
+
+}
+.card-footer .stars svg{
+    font-size: 20px !important;
+    fill: #EBC837 !important;
+}
+.btn-card-travel{
+    padding: 0.5rem 1.4rem ;
+    margin: 2rem auto;
+    width:fit-content;
+    display: block;
+    border-radius: 16px;
+    font-size: 20px;
+    text-transform: uppercase;
+    
+    color: #fff;
+    border: 2px solid var(--main-color);
+    background-color: #EBC837;
+    transition:  ease-in-out .3s;
+
+}
+.btn-card-travel:hover{
+    background-color: #408EA0;
+    border: 2px solid #408EA0;
+}

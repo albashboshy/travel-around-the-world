@@ -1,0 +1,72 @@
+.subscribe{
+    background-image: url('../assets/bg-image-77.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding:1.9rem 0;
+    color: #fff;
+}
+.subscribe h1{
+    font-size: 30px;
+    font-weight: bold;
+}
+@media(min-width:992px){
+    .subscribe h1{
+        font-size: 50px;
+        margin-bottom: 2rem;
+    }
+}
+.subscribe img{
+    margin-top: 1rem ;
+}
+.subscribe p{
+    color:#B6B5BD;
+    margin: 1rem auto;
+    font-size: 20px;
+    width: 70%;
+    line-height: 1.9;
+    
+}
+@media(max-width:768px){
+    .subscribe p{
+        width: 100%;
+    }
+}
+.form{
+    background-color: #fff;
+    padding: 0.7rem ;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem 0;
+    border: 1px solid var(--main-color);
+}
+.form input{
+    width: 80%;
+    outline: none;
+    border: none;
+    background-color: transparent;
+    padding: 0.5rem;
+}
+.form input::placeholder{
+    color: #000;
+    text-transform: capitalize;
+    font-style: italic;
+    font-size: 16px;
+
+}
+.form .btn-subscribe{
+    outline: none;
+    padding: 0.8rem  2rem;
+    font-size: 20px;
+    border-radius: 18px;
+    border: 1px solid    var(--main-color);
+    background-color: var(--main-color);
+}
+@media(min-width:992px){
+    .form{
+        width: 50%;
+        margin: 2rem auto;
+    }
+}

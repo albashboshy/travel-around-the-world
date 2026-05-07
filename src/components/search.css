@@ -1,0 +1,120 @@
+.search-content img{
+    width:100px !important;
+}
+.search-content h2{
+    text-transform: uppercase;
+    padding-top: 1rem ;
+    font-family: 'Playball' cursive;
+}
+.search-content h1{
+    font-weight: bold;
+    margin-top: 1rem ;
+}
+@media(min-width:992px){
+    .search-content h1{
+        font-size: 4rem;
+        font-style: italic  ;
+  font-family: 'Playball' cursive   ;
+        font-weight: 900;
+    
+    }
+}
+.search-content p{
+    margin-top: 1.5rem;
+    font-size: 18px;
+    width: 80%;
+    margin: auto;
+    margin-bottom: 1.5rem;
+}
+@media(min-width:992px){
+    .search-content p{
+        width: 50%;
+         font-size: 24px;
+    }
+}
+.tour {
+    margin: 1rem auto  ;
+    width: 100%;
+    cursor: pointer;
+    padding: 0.5rem 0;
+    display: flex;
+    justify-content: center ;
+    gap:.5rem;
+}
+.tour img{
+    
+    width: 60px;
+
+}   
+.tour p{
+    padding-top: .4rem ;
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--main-color);
+}
+
+.options{
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(190px,1fr)) ;
+    gap:1rem;
+    margin-top: 1rem;
+
+}
+.options select {
+    border: 1px solid var(--main-color) ;
+    outline: none;
+    padding: .5rem 1rem ;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 10px;
+    font-size: 18px;
+  
+
+}
+.options select:focus{
+    border: 1px solid var(--main-color) ;
+    outline: none;
+   
+    border-radius: 10px;
+}
+.options .s-btn{
+    background-color: var(--main-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    height: 45px;
+    margin-top: 2rem ;
+    border-radius: 10px;
+    
+    cursor: pointer;
+    color: #fff;
+    border: none;
+    outline: none;
+    transition: ease-in-out .3s;
+}
+.options .s-btn input{
+
+
+   
+    background-color: var(--main-color);
+    color: #fff;
+    font-size: 20px;
+    transition: ease-in-out .3s;
+   
+
+}
+.options input[type='submit']{
+    outline: none !important;
+    border: none !important;
+    text-transform: capitalize;
+}
+.options .s-btn:hover,
+.options .s-btn:active{
+    background-color: #688D7C;
+}
+.options .s-btn:hover input,
+.options .s-btn:active input{
+    background-color: #688D7C;
+}   

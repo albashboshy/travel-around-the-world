@@ -1,0 +1,112 @@
+.footer {
+  background-image: url("../assets/bg-image-79.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 5rem 0;
+}
+.footer .up{
+    text-align: center;
+    font-size: 25px;
+    margin: 0.5rem auto;
+    cursor: pointer;
+    display: block;
+   
+    animation:  up ease-in-out 1s alternate infinite;
+    transition: color ease-in-out 0.3s;
+}
+@keyframes up {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+.footer .up:hover{
+    color: var(--main-color);
+}
+.footer h5 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+.footer p {
+  font-size: 18px;
+}
+.about-us .links {
+  display: flex;
+  margin-top: 2rem;
+
+  gap: 0.5rem;
+  padding: 0.5rem;
+  list-style-type: none;
+}
+.about-us .links li {
+  font-size: 23px;
+  background-color: #ddd;
+  padding: 8px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.about-us .links li:hover {
+  background-color: #ac86da;
+}
+.info ul,
+.services ul {
+  display: flex;
+  padding: 0;
+  list-style-type: none;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: ease-in-out 0.3s;
+}
+.info ul li,
+.services ul li {
+  transition: ease-in-out 0.3s;
+  font-size: 18px;
+}
+.info ul li:hover,
+.services ul li:hover {
+  transform: translate(10px);
+  color: var(--main-color);
+}
+.news-img-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+.news-img-container img {
+  width: calc(90% / 3);
+  margin: 0.2rem;
+}
+.designed{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem ;
+}
+@media(max-width:768px){
+    .designed{
+        flex-direction: column;
+        
+    }
+}
+.designed p {
+  text-transform: capitalize;
+  font-size: 20px;
+  margin-top: 2rem;
+  font-style: italic;
+}
+.designed p span{
+    color: blueviolet ;
+    font-weight: bold;
+   
+}

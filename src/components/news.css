@@ -1,0 +1,43 @@
+.news .card-body h5{
+    transition:  color ease-in-out 0.3s;
+}
+.news .card-body h5:hover{
+    color: var(--main-color);
+
+
+
+}
+.news .card-body p{
+    color: rgb(58, 49, 49);
+    line-height: 1.5;
+}
+.news .card-body a{
+    font-weight: bold;
+    text-decoration: none;
+    padding-bottom: 0.5rem;
+    color: #9F9F9F;
+    transition: color ease-in-out 0.3s;
+    border-bottom:  1px solid black;
+}
+.news .card-body a:hover{
+    color: var(--main-color);
+}
+.swiper-button-next,
+.swiper-button-prev{
+    top: 30% !important;
+    padding: 0.5rem  0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 40px !important;
+    height: 40px !important;
+    background-color:#fff !important;
+    color: var(--main-color) !important;
+}
+.swiper-button-next{
+    right: 0 !important;
+}
+
+.swiper-button-prev {
+    left: 0 !important;
+}

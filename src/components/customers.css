@@ -1,0 +1,83 @@
+.customers{
+    background-image: url('../assets/bg-image-76.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding:1.5rem 0;
+    color: #fff;
+}
+.customers h2:first-child{
+    font-size: 50px;
+    margin-top: 1rem ;
+    
+}
+.customers h2:nth-child(2){
+    font-family: "Playball";
+    width: 70%;
+    margin: 1rem auto;
+    font-size: 40px;
+    font-weight: bold;
+}
+.customers h2:nth-child(2) span{
+    color: var(--main-color);
+}
+@media (min-width:992px){
+    .customers h2:nth-child(2){
+        font-size: 50px;
+        width: 55%;
+        line-height: 4rem ;
+    }
+}
+.customers .counters{
+    display: grid;
+grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); 
+   gap: 1rem ;
+   margin: 1rem auto;
+   
+}
+@media(min-width:790px){
+    .customers .counters{
+     grid-template-columns: repeat(auto-fit, minmax(120px,1fr));   
+    width: 60%;
+
+    }
+}
+.counters .counter{
+    background-color: #314a4c53;
+    
+    width: 100%;
+    border-radius: 16px;
+    text-align: center;
+
+}   
+.counter p{
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: capitalize;
+    padding: 0.4rem ;
+}
+.counter p:nth-child(1){
+    
+    margin-bottom: 0 !important;
+
+}
+.counter p:nth-child(1){
+
+        height: 20px;
+        font-size: 30px;
+}
+.book-this-tour{
+    width: fit-content;
+    padding: 0.9rem 2rem ;
+    margin: 2rem auto;
+    width:fit-content;
+    display: block;
+    border-radius: 16px;
+    font-size: 20px;
+    background-color: var(--main-color);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    text-transform: capitalize;
+    font-weight: bold;
+}

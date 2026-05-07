@@ -1,0 +1,68 @@
+.hero{
+    background-image: url("../assets/bg-image-74.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    padding:1rem 0;
+}
+.hero-content{
+    margin-top: 5rem;
+    color: #fff;
+}   
+.hero-content h2{
+    text-transform: uppercase;
+    padding-top: 1rem ;
+    font-family: 'Playball';
+    font-weight: bold;
+}
+.hero-content h1{
+    font-weight: bold;
+    margin-top: 1rem ;
+    font-family: 'Playball';   
+}
+@media(min-width:992px){
+    .hero-content h1{
+        font-size: 5rem;
+        font-style: italic  ;
+  font-family: 'Playball' cursive   ;
+        font-weight: 900;
+    
+    }
+}
+.hero-content p{
+    margin-top: 1.5rem;
+    font-size: 18px;
+    width: 80%;
+    margin: auto;
+    margin-bottom: 1.5rem;
+}
+@media(min-width:992px){
+    .hero-content p{
+        width: 50%;
+        font-size: 24px;
+    }
+}
+ .btn-travel{
+    margin-top: 2rem ;
+    border-radius: 16px ;
+    background-color: var(--main-color);
+    padding: 0.5rem  1rem ;
+    color: #fff;
+    font-size: 20px;
+    outline: none;
+    border: 2px solid var(--main-color);
+    text-transform: capitalize  ;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-travel:hover{
+    background-color: transparent;
+    border: 2px solid #fff;
+}
+@media(min-width:992px){
+    .btn-travel{
+        font-size: 24px;
+        padding: 0.5rem 2rem;
+    }
+}
